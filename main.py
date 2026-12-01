@@ -1,4 +1,4 @@
-actual_cost=100
+actual_cost=100 
 
 sell_amount=120
 
